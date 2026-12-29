@@ -2,7 +2,7 @@
 
 **ProtoRail** is a native, high-performance desktop electronic design automation (EDA) and circuit simulation workbench built in Rust. It combines schematic capture, real-time MNA circuit simulation, custom component authoring (PRSL), and 3D procedural modeling in a single portable application.
 
-> **Repository Notice:** This repository hosts official compiled binary releases, cryptographically signed update manifests, and the public issue tracker for ProtoRail. Source code is maintained privately.
+> **Repository Notice:** This repository hosts official compiled binary releases, cryptographically signed update manifests, and the public issue tracker for ProtoRail.
 
 ---
 
