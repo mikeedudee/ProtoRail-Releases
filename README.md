@@ -31,5 +31,5 @@ Every official release includes a `SHA256SUMS.txt` manifest and an offline-signe
 
 ## License & Copyright
 
-Copyright © 2026 **ProtoRail Lab / Hiraya Engineering Industries Inc.** All Rights Reserved.  
+Copyright © 2026 **ProtoRail Lab** All Rights Reserved.  
 Compiled binaries distributed through this repository are proprietary software. Redistribution, reverse engineering, or unauthorized modification is prohibited without explicit written permission.
